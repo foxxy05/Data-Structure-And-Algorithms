@@ -56,9 +56,24 @@ void insertAtTail(Node* &head, int data){
 //  Now the newNode is inserted at the end of the linked list
 }
 
+void deleteAtHead(Node* &head) {
+    if(head == NULL) {
+        cout << "List is empty" << endl;
+        return;
+    }
+    Node* temp = head;
+    head = head->next;
+    delete temp;
+
+//  Store the current head in temp so we don't lose its address
+//  Move head to the next node
+//  Delete the old head using temp
+//  
+//  Now the second node becomes the new head
+}
 
 void display(Node *head){
-    Node *temp = head;
+    Node* temp = head;
 
     while(temp != NULL){
         cout << temp -> data << "  ->  ";
